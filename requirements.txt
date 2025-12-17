@@ -6,11 +6,11 @@ Flask-SocketIO==5.3.6
 sqlite3
 
 # HTTP requests for Ollama
-requests==2.31.0
+requests==2.32.4
 
 # Utility libraries
 python-dotenv==1.0.0
-werkzeug==2.3.7
+werkzeug==3.1.4
 
 # Additional utilities
 PyYAML==6.0.1
@@ -21,11 +21,11 @@ pytest==7.4.2
 pytest-flask==1.2.0
 
 # Production server
-gunicorn==21.2.0
+gunicorn==22.0.0
 
 # Optional: For enhanced functionality
 numpy==1.24.3
 pandas==2.0.3
 
 # Security
-cryptography==41.0.4
+cryptography==44.0.1
